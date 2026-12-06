@@ -16,6 +16,14 @@ Because the vectors are normalized, cosine similarity reduces to a dot product, 
 
 $$\mathbf{s} = V\mathbf{q}, \qquad s_i = \frac{\mathbf{v}_i \cdot \mathbf{q}}{\lVert \mathbf{v}_i \rVert \, \lVert \mathbf{q} \rVert} = \mathbf{v}_i \cdot \mathbf{q}$$
 
+Where:
+- $V$ is the matrix of normalized document embedding vectors (one row per chunk).
+- $\mathbf{q}$ is the normalized embedding vector of the user's query.
+- $\mathbf{s}$ is the vector of similarity scores; $s_i$ is the cosine similarity between the query and the $i$-th chunk.
+- $\mathbf{v}_i$ is the embedding vector of the $i$-th chunk (the $i$-th row of $V$).
+
+Since all vectors are normalized to unit length, cosine similarity reduces to the dot product.
+
 ## Project structure
 
 ```
