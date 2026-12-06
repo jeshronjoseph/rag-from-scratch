@@ -1,0 +1,6 @@
+sentence-transformers
+numpy
+pypdf
+matplotlib
+google-genai
+python-dotenv
