@@ -1,0 +1,92 @@
+[
+  {
+    "question": "How many books can an undergraduate borrow at once?",
+    "source": "01_library.txt",
+    "evidence": "borrow up to four books at a time"
+  },
+  {
+    "question": "What is the late return fee?",
+    "source": "01_library.txt",
+    "evidence": "late return fee of Rs. 5 per book per day"
+  },
+  {
+    "question": "What is the campus Wi-Fi network called?",
+    "source": "02_wifi_and_it.txt",
+    "evidence": "network is named NSU-Student"
+  },
+  {
+    "question": "How much does colour printing cost per page?",
+    "source": "03_printing.txt",
+    "evidence": "Colour printing costs Rs. 10 per page"
+  },
+  {
+    "question": "Where is the IT Helpdesk?",
+    "source": "02_wifi_and_it.txt",
+    "evidence": "IT Helpdesk in Block C, Room 104"
+  },
+  {
+    "question": "I am an undergraduate. What is the maximum number of books I can take home?",
+    "source": "01_library.txt",
+    "evidence": "borrow up to four books at a time"
+  },
+  {
+    "question": "My wireless connection isn't working. Where can I get technical assistance?",
+    "source": "02_wifi_and_it.txt",
+    "evidence": "IT Helpdesk in Block C, Room 104"
+  },
+  {
+    "question": "I need to print a presentation with coloured pages. What will each page cost?",
+    "source": "03_printing.txt",
+    "evidence": "Colour printing costs Rs. 10 per page"
+  },
+  {
+    "question": "I forgot my campus account password. What should I do first?",
+    "source": "02_wifi_and_it.txt",
+    "evidence": "use the password reset page on the university portal"
+  },
+  {
+    "question": "Can I visit the library on Saturday, and what are its opening hours?",
+    "source": "01_library.txt",
+    "evidence": "it is open from 9:00 AM to 6:00 PM"
+  },
+  {
+    "question": "I want to book a lab for a group of 12 students. How early must I book, and whose approval is required?",
+    "source": "04_lab_booking.txt",
+    "evidence": "must be made at least 24 hours before"
+  },
+  {
+    "question": "I have a printing problem because the printer charged me but printed nothing. Where can I report it, and what details should I provide?",
+    "source": "03_printing.txt",
+    "evidence": "report the issue to the library circulation desk"
+  },
+  {
+    "question": "I need help with academic advising. Where should I go, and when is the office open?",
+    "source": "05_student_support.txt",
+    "evidence": "help with academic advising"
+  },
+  {
+    "question": "Which Wi-Fi network is available in the outdoor sports areas?",
+    "source": "02_wifi_and_it.txt",
+    "evidence": "not guaranteed in outdoor sports areas"
+  },
+  {
+    "question": "Can a student borrow a reference book and take it home?",
+    "source": "01_library.txt",
+    "evidence": "may only be used inside the library"
+  },
+  {
+    "question": "How many devices can connect to one student Wi-Fi account simultaneously?",
+    "source": "02_wifi_and_it.txt",
+    "evidence": "connect up to three personal devices simultaneously"
+  },
+  {
+    "question": "What happens if a student misses two lab bookings without cancelling within one calendar month?",
+    "source": "04_lab_booking.txt",
+    "evidence": "lose booking access for seven days"
+  },
+  {
+    "question": "Can unused printing credit be carried over to the next semester?",
+    "source": "03_printing.txt",
+    "evidence": "Unused printing credit expires at the end of that semester"
+  }
+]

@@ -1,0 +1,2 @@
+chunks,recall@1,recall@3,recall@5,recall@10,mrr
+5,0.944,1.000,1.000,1.000,0.972
