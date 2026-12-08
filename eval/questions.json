@@ -88,5 +88,155 @@
     "question": "Can unused printing credit be carried over to the next semester?",
     "source": "03_printing.txt",
     "evidence": "Unused printing credit expires at the end of that semester"
+  },
+  {
+    "question": "At what time does lunch begin at the main canteen?",
+    "source": "06_cafeteria.txt",
+    "evidence": "Lunch is served from 12:00 PM to 2:30 PM"
+  },
+  {
+    "question": "Can I hold a table in advance at the canteen for my friends?",
+    "source": "06_cafeteria.txt",
+    "evidence": "does not provide table reservations"
+  },
+  {
+    "question": "By what time do hostel residents have to be back on a Saturday night?",
+    "source": "07_hostel_rules.txt",
+    "evidence": "by 10:30 PM on Fridays and Saturdays"
+  },
+  {
+    "question": "Can my parents come up to my hostel room when they visit?",
+    "source": "07_hostel_rules.txt",
+    "evidence": "Visitors are not allowed inside student rooms"
+  },
+  {
+    "question": "How frequently does the campus bus come during the morning rush?",
+    "source": "08_transport.txt",
+    "evidence": "scheduled every 15 minutes"
+  },
+  {
+    "question": "I left my bag on the shuttle. Who should I contact?",
+    "source": "08_transport.txt",
+    "evidence": "contact the Transport Office in Block D, Room 12"
+  },
+  {
+    "question": "How early should I get to the exam hall before the paper starts?",
+    "source": "09_examination_policy.txt",
+    "evidence": "at least 20 minutes before the scheduled start time"
+  },
+  {
+    "question": "I got to the exam very late. Will I still be allowed to sit it?",
+    "source": "09_examination_policy.txt",
+    "evidence": "arrive more than 30 minutes after the examination begins"
+  },
+  {
+    "question": "What is the minimum class attendance needed to write the end-semester exam?",
+    "source": "10_attendance_policy.txt",
+    "evidence": "at least 75 percent attendance in each course"
+  },
+  {
+    "question": "If I submit a doctor's note, will my absence definitely be excused?",
+    "source": "10_attendance_policy.txt",
+    "evidence": "does not automatically guarantee that an absence will be excused"
+  },
+  {
+    "question": "For how long can I book a badminton court in one day?",
+    "source": "11_sports_facilities.txt",
+    "evidence": "limited to one hour per student per day"
+  },
+  {
+    "question": "What are the opening hours of the gym?",
+    "source": "11_sports_facilities.txt",
+    "evidence": "indoor fitness room is open from 6:30 AM to 8:30 PM"
+  },
+  {
+    "question": "How many interested students do I need in order to propose a new club?",
+    "source": "12_student_clubs.txt",
+    "evidence": "names of at least ten interested students"
+  },
+  {
+    "question": "How far ahead must a club ask for a campus room for its meeting?",
+    "source": "12_student_clubs.txt",
+    "evidence": "at least five working days before an event"
+  },
+  {
+    "question": "How long does the university keep items that nobody claims?",
+    "source": "13_lost_and_found.txt",
+    "evidence": "Unclaimed items are held for 60 calendar days"
+  },
+  {
+    "question": "I found a wallet in a classroom building. Where do I hand it in?",
+    "source": "13_lost_and_found.txt",
+    "evidence": "handed to the security desk at the main entrance"
+  },
+  {
+    "question": "Do I have to make an appointment to see the campus doctor for a routine check?",
+    "source": "14_health_centre.txt",
+    "evidence": "No appointment is required for routine visits"
+  },
+  {
+    "question": "Can I stay overnight at the health centre if I feel very unwell?",
+    "source": "14_health_centre.txt",
+    "evidence": "does not provide overnight observation or inpatient services"
+  },
+  {
+    "question": "My bank shows the money was deducted but the portal does not show my fee as paid. What should I do?",
+    "source": "15_fee_payment.txt",
+    "evidence": "wait up to 24 hours for the transaction status to update"
+  },
+  {
+    "question": "Which ways of paying tuition does the portal support?",
+    "source": "15_fee_payment.txt",
+    "evidence": "accepts online bank transfers and card payments"
+  },
+  {
+    "question": "How much will I have to pay to get a new ID card?",
+    "source": "16_id_card_policy.txt",
+    "evidence": "Replacement cards cost Rs. 150"
+  },
+  {
+    "question": "My ID card was stolen. Which office should I report it to?",
+    "source": "16_id_card_policy.txt",
+    "evidence": "ID Card Office in Block A, Room 105"
+  },
+  {
+    "question": "How many minutes does a resume review session last?",
+    "source": "17_career_services.txt",
+    "evidence": "Each appointment is scheduled for 20 minutes"
+  },
+  {
+    "question": "Where can I find the office that helps with mock interviews?",
+    "source": "17_career_services.txt",
+    "evidence": "Block F, Room 204"
+  },
+  {
+    "question": "How many working days before an event must a department request an event space?",
+    "source": "18_event_space_booking.txt",
+    "evidence": "at least seven working days before the event"
+  },
+  {
+    "question": "Is any extra approval needed if I expect a very large crowd at my event?",
+    "source": "18_event_space_booking.txt",
+    "evidence": "more than 100 attendees require approval from the Campus Administration Office"
+  },
+  {
+    "question": "Where do I leave my bike when I come to campus?",
+    "source": "19_parking_policy.txt",
+    "evidence": "two-wheeler parking is located in the east parking area"
+  },
+  {
+    "question": "What do I need to do before bringing my car to campus?",
+    "source": "19_parking_policy.txt",
+    "evidence": "register the vehicle through the student portal"
+  },
+  {
+    "question": "Where can I look up semester start dates and exam periods?",
+    "source": "20_academic_calendar.txt",
+    "evidence": "official academic calendar on the student portal"
+  },
+  {
+    "question": "I want to change my courses after the add/drop period has ended. Who must approve it?",
+    "source": "20_academic_calendar.txt",
+    "evidence": "require approval from the Academic Office"
   }
 ]

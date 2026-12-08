@@ -81,14 +81,15 @@ Unanswerable questions (information not in the documents) are tested manually: t
 
 Chunk size: 150 words, overlap: 30 words, top-k retrieval.
 
-Questions evaluated: 18
+Questions evaluated: 48
 
-Chunks in index: 5
+Chunks in index: 20
 
 | Metric | Score |
 |--------|-------|
-| Recall@1 | 0.944 |
+| Recall@1 | 0.958 |
 | Recall@3 | 1.000 |
 | Recall@5 | 1.000 |
 | Recall@10 | 1.000 |
+| MRR | 0.976 |
 
