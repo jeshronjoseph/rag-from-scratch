@@ -1,242 +1,302 @@
 [
   {
-    "question": "How many books can an undergraduate borrow at once?",
-    "source": "01_library.txt",
-    "evidence": "borrow up to four books at a time"
+    "question": "During what daily interval can an ordinary student use the central campus library?",
+    "source": "01_central_library.txt",
+    "evidence": "operates from 07:20 until 22:40"
   },
   {
-    "question": "What is the late return fee?",
-    "source": "01_library.txt",
-    "evidence": "late return fee of Rs. 5 per book per day"
+    "question": "How many extra borrowing periods can a central-library user request when nobody else has reserved the item?",
+    "source": "01_central_library.txt",
+    "evidence": "request 2 renewals"
   },
   {
-    "question": "What is the campus Wi-Fi network called?",
-    "source": "02_wifi_and_it.txt",
-    "evidence": "network is named NSU-Student"
+    "question": "Where can central-library users find the designated silent reading desks?",
+    "source": "01_central_library.txt",
+    "evidence": "assigned in Room C-208"
   },
   {
-    "question": "How much does colour printing cost per page?",
-    "source": "03_printing.txt",
-    "evidence": "Colour printing costs Rs. 10 per page"
+    "question": "How quickly should a paid replacement card be provided to a central-library user?",
+    "source": "01_central_library.txt",
+    "evidence": "within 2 working days"
   },
   {
-    "question": "Where is the IT Helpdesk?",
-    "source": "02_wifi_and_it.txt",
-    "evidence": "IT Helpdesk in Block C, Room 104"
+    "question": "What is the charge for a visitor credential at the central library?",
+    "source": "01_central_library.txt",
+    "evidence": "pass costs Rs. 50"
   },
   {
-    "question": "I am an undergraduate. What is the maximum number of books I can take home?",
-    "source": "01_library.txt",
-    "evidence": "borrow up to four books at a time"
+    "question": "What are the regular daily access hours at the engineering library?",
+    "source": "02_engineering_library.txt",
+    "evidence": "operates from 08:10 until 21:50"
   },
   {
-    "question": "My wireless connection isn't working. Where can I get technical assistance?",
-    "source": "02_wifi_and_it.txt",
-    "evidence": "IT Helpdesk in Block C, Room 104"
+    "question": "How many items may an undergraduate keep from the engineering collection at once?",
+    "source": "02_engineering_library.txt",
+    "evidence": "up to 5 physical items"
   },
   {
-    "question": "I need to print a presentation with coloured pages. What will each page cost?",
-    "source": "03_printing.txt",
-    "evidence": "Colour printing costs Rs. 10 per page"
+    "question": "What daily amount is assessed when an engineering-library loan is returned late?",
+    "source": "02_engineering_library.txt",
+    "evidence": "charge of Rs. 6 per day"
   },
   {
-    "question": "I forgot my campus account password. What should I do first?",
-    "source": "02_wifi_and_it.txt",
-    "evidence": "use the password reset page on the university portal"
+    "question": "Where can engineering-library users find the designated silent reading desks?",
+    "source": "02_engineering_library.txt",
+    "evidence": "assigned in Room E-305"
   },
   {
-    "question": "Can I visit the library on Saturday, and what are its opening hours?",
-    "source": "01_library.txt",
-    "evidence": "it is open from 9:00 AM to 6:00 PM"
+    "question": "How much does a visitor pass for the engineering library cost?",
+    "source": "02_engineering_library.txt",
+    "evidence": "pass costs Rs. 65"
   },
   {
-    "question": "I want to book a lab for a group of 12 students. How early must I book, and whose approval is required?",
-    "source": "04_lab_booking.txt",
-    "evidence": "must be made at least 24 hours before"
+    "question": "What time range is the online research portal ordinarily available each day?",
+    "source": "03_digital_resources.txt",
+    "evidence": "operates from 06:00 until 01:00"
   },
   {
-    "question": "I have a printing problem because the printer charged me but printed nothing. Where can I report it, and what details should I provide?",
-    "source": "03_printing.txt",
-    "evidence": "report the issue to the library circulation desk"
+    "question": "How many simultaneous portal sessions are allocated to an undergraduate?",
+    "source": "03_digital_resources.txt",
+    "evidence": "up to 4 concurrent sessions"
   },
   {
-    "question": "I need help with academic advising. Where should I go, and when is the office open?",
-    "source": "05_student_support.txt",
-    "evidence": "help with academic advising"
+    "question": "Where is the dedicated digital study seating situated?",
+    "source": "03_digital_resources.txt",
+    "evidence": "Digital Suite D-208"
   },
   {
-    "question": "Which Wi-Fi network is available in the outdoor sports areas?",
-    "source": "02_wifi_and_it.txt",
-    "evidence": "not guaranteed in outdoor sports areas"
+    "question": "What is the charge for a non-member guest's digital access credential?",
+    "source": "03_digital_resources.txt",
+    "evidence": "pass costs Rs. 35"
   },
   {
-    "question": "Can a student borrow a reference book and take it home?",
-    "source": "01_library.txt",
-    "evidence": "may only be used inside the library"
+    "question": "How soon is a replacement credential delivered for someone using the digital research portal?",
+    "source": "03_digital_resources.txt",
+    "evidence": "within 1 working day"
   },
   {
-    "question": "How many devices can connect to one student Wi-Fi account simultaneously?",
-    "source": "02_wifi_and_it.txt",
-    "evidence": "connect up to three personal devices simultaneously"
+    "question": "What is the main rule for how far in advance a computer lab slot can be requested?",
+    "source": "04_computer_lab_booking.txt",
+    "evidence": "up to 12 days"
   },
   {
-    "question": "What happens if a student misses two lab bookings without cancelling within one calendar month?",
-    "source": "04_lab_booking.txt",
-    "evidence": "lose booking access for seven days"
+    "question": "Which room is assigned for standard computer-lab reservations?",
+    "source": "04_computer_lab_booking.txt",
+    "evidence": "assigned to Room C-401"
   },
   {
-    "question": "Can unused printing credit be carried over to the next semester?",
-    "source": "03_printing.txt",
-    "evidence": "Unused printing credit expires at the end of that semester"
+    "question": "What refundable amount must be paid for controlled computer-lab access?",
+    "source": "04_computer_lab_booking.txt",
+    "evidence": "deposit of Rs. 300"
   },
   {
-    "question": "At what time does lunch begin at the main canteen?",
-    "source": "06_cafeteria.txt",
-    "evidence": "Lunch is served from 12:00 PM to 2:30 PM"
+    "question": "How many future computer-lab reservations can one account keep simultaneously?",
+    "source": "04_computer_lab_booking.txt",
+    "evidence": "hold 2 bookings"
   },
   {
-    "question": "Can I hold a table in advance at the canteen for my friends?",
-    "source": "06_cafeteria.txt",
-    "evidence": "does not provide table reservations"
+    "question": "On what weekday and clock time is servicing planned for computer-lab equipment?",
+    "source": "04_computer_lab_booking.txt",
+    "evidence": "Scheduled maintenance occurs on Wednesday 18:00"
   },
   {
-    "question": "By what time do hostel residents have to be back on a Saturday night?",
-    "source": "07_hostel_rules.txt",
-    "evidence": "by 10:30 PM on Fridays and Saturdays"
+    "question": "What is the main rule for how far in advance an electronics workbench can be requested?",
+    "source": "05_electronics_lab_booking.txt",
+    "evidence": "up to 15 days"
   },
   {
-    "question": "Can my parents come up to my hostel room when they visit?",
-    "source": "07_hostel_rules.txt",
-    "evidence": "Visitors are not allowed inside student rooms"
+    "question": "Which room hosts the standard electronics-lab sessions?",
+    "source": "05_electronics_lab_booking.txt",
+    "evidence": "assigned to Room E-216"
   },
   {
-    "question": "How frequently does the campus bus come during the morning rush?",
-    "source": "08_transport.txt",
-    "evidence": "scheduled every 15 minutes"
+    "question": "What sum is held as a refundable deposit for supervised electronics-lab use?",
+    "source": "05_electronics_lab_booking.txt",
+    "evidence": "deposit of Rs. 500"
   },
   {
-    "question": "I left my bag on the shuttle. Who should I contact?",
-    "source": "08_transport.txt",
-    "evidence": "contact the Transport Office in Block D, Room 12"
+    "question": "What is the maximum number of upcoming electronics-lab bookings an account can retain?",
+    "source": "05_electronics_lab_booking.txt",
+    "evidence": "hold 3 bookings"
   },
   {
-    "question": "How early should I get to the exam hall before the paper starts?",
-    "source": "09_examination_policy.txt",
-    "evidence": "at least 20 minutes before the scheduled start time"
+    "question": "When is the electronics facility unavailable for its regular technical servicing?",
+    "source": "05_electronics_lab_booking.txt",
+    "evidence": "Scheduled maintenance occurs on Thursday 17:30"
   },
   {
-    "question": "I got to the exam very late. Will I still be allowed to sit it?",
-    "source": "09_examination_policy.txt",
-    "evidence": "arrive more than 30 minutes after the examination begins"
+    "question": "What is the main rule for how far in advance the seminar venue can be requested?",
+    "source": "06_seminar_hall_booking.txt",
+    "evidence": "up to 30 days"
   },
   {
-    "question": "What is the minimum class attendance needed to write the end-semester exam?",
-    "source": "10_attendance_policy.txt",
-    "evidence": "at least 75 percent attendance in each course"
+    "question": "Which hall is allocated for ordinary seminar reservations?",
+    "source": "06_seminar_hall_booking.txt",
+    "evidence": "assigned to Hall S-102"
   },
   {
-    "question": "If I submit a doctor's note, will my absence definitely be excused?",
-    "source": "10_attendance_policy.txt",
-    "evidence": "does not automatically guarantee that an absence will be excused"
+    "question": "What refundable amount must event organisers lodge to secure the campus presentation space?",
+    "source": "06_seminar_hall_booking.txt",
+    "evidence": "deposit of Rs. 2,000"
   },
   {
-    "question": "For how long can I book a badminton court in one day?",
-    "source": "11_sports_facilities.txt",
-    "evidence": "limited to one hour per student per day"
+    "question": "How many advance event reservations may remain active on one account?",
+    "source": "06_seminar_hall_booking.txt",
+    "evidence": "hold 2 reservations"
   },
   {
-    "question": "What are the opening hours of the gym?",
-    "source": "11_sports_facilities.txt",
-    "evidence": "indoor fitness room is open from 6:30 AM to 8:30 PM"
+    "question": "What day and clock time are reserved for routine servicing of the university's presentation venue?",
+    "source": "06_seminar_hall_booking.txt",
+    "evidence": "Scheduled maintenance occurs on Monday 07:00"
   },
   {
-    "question": "How many interested students do I need in order to propose a new club?",
-    "source": "12_student_clubs.txt",
-    "evidence": "names of at least ten interested students"
+    "question": "What is the regular undergraduate tuition amount for one billing cycle?",
+    "source": "07_tuition_fees.txt",
+    "evidence": "is Rs. 68,400"
   },
   {
-    "question": "How far ahead must a club ask for a campus room for its meeting?",
-    "source": "12_student_clubs.txt",
-    "evidence": "at least five working days before an event"
+    "question": "What extra money is assessed when tuition remains outstanding beyond its grace window?",
+    "source": "07_tuition_fees.txt",
+    "evidence": "late charge of Rs. 750"
   },
   {
-    "question": "How long does the university keep items that nobody claims?",
-    "source": "13_lost_and_found.txt",
-    "evidence": "Unclaimed items are held for 60 calendar days"
+    "question": "What is the largest amount allowed in one online tuition transaction?",
+    "source": "07_tuition_fees.txt",
+    "evidence": "transfer is Rs. 2,00,000"
   },
   {
-    "question": "I found a wallet in a classroom building. Where do I hand it in?",
-    "source": "13_lost_and_found.txt",
-    "evidence": "handed to the security desk at the main entrance"
+    "question": "By what date must a student withdraw to remain within the tuition refund cut-off?",
+    "source": "07_tuition_fees.txt",
+    "evidence": "before 31 August 2027"
   },
   {
-    "question": "Do I have to make an appointment to see the campus doctor for a routine check?",
-    "source": "14_health_centre.txt",
-    "evidence": "No appointment is required for routine visits"
+    "question": "Which identifier appears on the certificate issued for tuition-related financial documentation?",
+    "source": "07_tuition_fees.txt",
+    "evidence": "identified as Form T-7"
   },
   {
-    "question": "Can I stay overnight at the health centre if I feel very unwell?",
-    "source": "14_health_centre.txt",
-    "evidence": "does not provide overnight observation or inpatient services"
+    "question": "What amount is billed to an undergraduate for the standard hostel fee cycle?",
+    "source": "08_hostel_fees.txt",
+    "evidence": "is Rs. 46,800"
   },
   {
-    "question": "My bank shows the money was deducted but the portal does not show my fee as paid. What should I do?",
-    "source": "15_fee_payment.txt",
-    "evidence": "wait up to 24 hours for the transaction status to update"
+    "question": "How much is the late penalty on an unpaid hostel account after its grace window?",
+    "source": "08_hostel_fees.txt",
+    "evidence": "late charge of Rs. 620"
   },
   {
-    "question": "Which ways of paying tuition does the portal support?",
-    "source": "15_fee_payment.txt",
-    "evidence": "accepts online bank transfers and card payments"
+    "question": "What ceiling applies to a single electronic transfer toward hostel charges?",
+    "source": "08_hostel_fees.txt",
+    "evidence": "transfer is Rs. 1,50,000"
   },
   {
-    "question": "How much will I have to pay to get a new ID card?",
-    "source": "16_id_card_policy.txt",
-    "evidence": "Replacement cards cost Rs. 150"
+    "question": "Until which date can a resident withdraw and remain eligible under the hostel withdrawal rule?",
+    "source": "08_hostel_fees.txt",
+    "evidence": "before 20 September 2027"
   },
   {
-    "question": "My ID card was stolen. Which office should I report it to?",
-    "source": "16_id_card_policy.txt",
-    "evidence": "ID Card Office in Block A, Room 105"
+    "question": "Which identifier appears on the certificate for hostel payment documentation?",
+    "source": "08_hostel_fees.txt",
+    "evidence": "identified as Form H-8"
   },
   {
-    "question": "How many minutes does a resume review session last?",
-    "source": "17_career_services.txt",
-    "evidence": "Each appointment is scheduled for 20 minutes"
+    "question": "What amount does an undergraduate pay to register for an examination sitting?",
+    "source": "09_exam_fees_and_fines.txt",
+    "evidence": "is Rs. 1,850"
   },
   {
-    "question": "Where can I find the office that helps with mock interviews?",
-    "source": "17_career_services.txt",
-    "evidence": "Block F, Room 204"
+    "question": "What late amount is charged when examination dues are not paid on time?",
+    "source": "09_exam_fees_and_fines.txt",
+    "evidence": "late charge of Rs. 400"
   },
   {
-    "question": "How many working days before an event must a department request an event space?",
-    "source": "18_event_space_booking.txt",
-    "evidence": "at least seven working days before the event"
+    "question": "What is the permitted maximum for a single online examination-fee payment?",
+    "source": "09_exam_fees_and_fines.txt",
+    "evidence": "transfer is Rs. 75,000"
   },
   {
-    "question": "Is any extra approval needed if I expect a very large crowd at my event?",
-    "source": "18_event_space_booking.txt",
-    "evidence": "more than 100 attendees require approval from the Campus Administration Office"
+    "question": "What is the final date for withdrawal under the examination-fee refund rule?",
+    "source": "09_exam_fees_and_fines.txt",
+    "evidence": "before 25 November 2027"
   },
   {
-    "question": "Where do I leave my bike when I come to campus?",
-    "source": "19_parking_policy.txt",
-    "evidence": "two-wheeler parking is located in the east parking area"
+    "question": "Which certificate reference should students use for examination-fee tax documentation?",
+    "source": "09_exam_fees_and_fines.txt",
+    "evidence": "identified as Form E-9"
   },
   {
-    "question": "What do I need to do before bringing my car to campus?",
-    "source": "19_parking_policy.txt",
-    "evidence": "register the vehicle through the student portal"
+    "question": "During which hours does the IT support counter handle ordinary service requests?",
+    "source": "10_it_helpdesk.txt",
+    "evidence": "receives service requests from 07:30 to 20:30"
   },
   {
-    "question": "Where can I look up semester start dates and exam periods?",
-    "source": "20_academic_calendar.txt",
-    "evidence": "official academic calendar on the student portal"
+    "question": "How quickly should an urgent IT incident receive its first response?",
+    "source": "10_it_helpdesk.txt",
+    "evidence": "target of 15 minutes"
   },
   {
-    "question": "I want to change my courses after the add/drop period has ended. Who must approve it?",
-    "source": "20_academic_calendar.txt",
-    "evidence": "require approval from the Academic Office"
+    "question": "Which inbox accepts written requests for technical assistance?",
+    "source": "10_it_helpdesk.txt",
+    "evidence": "requests are accepted at helpdesk@northstar.example"
+  },
+  {
+    "question": "What is the maximum managed-network throughput stated by the IT office?",
+    "source": "10_it_helpdesk.txt",
+    "evidence": "up to 120 Mbps"
+  },
+  {
+    "question": "How much money is collected as a refundable deposit before a controlled IT device is loaned?",
+    "source": "10_it_helpdesk.txt",
+    "evidence": "deposit of Rs. 1,000"
+  },
+  {
+    "question": "What are the ordinary daily opening and closing times at the campus counselling service?",
+    "source": "11_student_counselling.txt",
+    "evidence": "receives service requests from 08:30 to 18:30"
+  },
+  {
+    "question": "What first-response target applies to urgent wellbeing cases?",
+    "source": "11_student_counselling.txt",
+    "evidence": "target of 20 minutes"
+  },
+  {
+    "question": "Where should students send written requests for counselling support?",
+    "source": "11_student_counselling.txt",
+    "evidence": "requests are accepted at wellbeing@northstar.example"
+  },
+  {
+    "question": "How long does temporary visitor wireless access remain active under counselling-centre support rules?",
+    "source": "11_student_counselling.txt",
+    "evidence": "expires after 12 hours"
+  },
+  {
+    "question": "What amount is taken as a refundable deposit for equipment issued through wellbeing services?",
+    "source": "11_student_counselling.txt",
+    "evidence": "deposit of Rs. 700"
+  },
+  {
+    "question": "What are the regular opening and closing times for the campus medical facility?",
+    "source": "12_health_centre.txt",
+    "evidence": "receives service requests from 07:00 to 22:00"
+  },
+  {
+    "question": "How soon should a high-priority patient at the campus clinic receive an initial reply?",
+    "source": "12_health_centre.txt",
+    "evidence": "target of 10 minutes"
+  },
+  {
+    "question": "Which inbox is designated for written contact with the university's medical service?",
+    "source": "12_health_centre.txt",
+    "evidence": "requests are accepted at health@northstar.example"
+  },
+  {
+    "question": "What minimum length must a password meet for an account in the campus medical service?",
+    "source": "12_health_centre.txt",
+    "evidence": "at least 14 characters"
+  },
+  {
+    "question": "For how many hours does a visitor's wireless connection remain enabled under the campus clinic policy?",
+    "source": "12_health_centre.txt",
+    "evidence": "expires after 8 hours"
   }
 ]
